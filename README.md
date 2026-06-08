@@ -42,3 +42,6 @@ A new desktop window will launch your personal application tracker!
 
 ## 🔒 Privacy First
 Since this uses **Ollama**, all resume analysis, cover letter generation, and profile building happens **100% locally** on your machine. Your personal data is never sent to a cloud provider!
+
+---
+Made with 💖 by Vaibhav Pandey.
